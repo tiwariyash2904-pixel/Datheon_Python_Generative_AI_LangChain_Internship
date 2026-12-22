@@ -1,0 +1,9 @@
+google-genai
+pydantic
+langchain
+langchain-community
+langchain-text-splitters
+langchain-chroma
+langchain-google-genai
+pypdf
+ddgs
